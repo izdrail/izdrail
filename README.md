@@ -113,7 +113,7 @@ class Profile extends Me
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-1%2C768%20hrs%2012%20mins-blue)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-208.2%20million%20lines%20of%20code-blue)
 
@@ -121,7 +121,7 @@ class Profile extends Me
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 17,723 Contributions in the Year 2026
+> 🏆 17,742 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -172,11 +172,11 @@ Linux                    38 mins             ███████████�
 **I Mostly Code in Python** 
 
 ```text
-Python                   25 repos            █████████░░░░░░░░░░░░░░░░   36.23 % 
-PHP                      12 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-TypeScript               10 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
-Rust                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
-Go                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
+Python                   25 repos            █████████░░░░░░░░░░░░░░░░   35.71 % 
+PHP                      12 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.14 % 
+TypeScript               10 repos            ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+Rust                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
+Go                       2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
 ```
 
 
@@ -186,7 +186,7 @@ Go                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/izdrail/izdrail/master/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 23:47:27 UTC
+ Last Updated on 15/12/2026 04:45:45 UTC
 <!--END_SECTION:waka-->
 ---
 
