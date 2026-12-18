@@ -111,7 +111,7 @@ class Profile extends Me
 # Weekly development breakdown
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C772%20hrs%2058%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C778%20hrs%2028%20mins-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue)
 
@@ -156,19 +156,19 @@ Sunday                   6827 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-PHP                      3 hrs 4 mins        ████████████████░░░░░░░░░   64.67 % 
-Other                    51 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
-Markdown                 44 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.50 % 
-TypeScript               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+PHP                      4 hrs 42 mins       ███████████████░░░░░░░░░░   58.68 % 
+Other                    1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
+Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
+JSON                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
+Python                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
 
 🔥 Editors: 
-Antigravity Desktop      3 hrs 21 mins       ██████████████████░░░░░░░   70.68 % 
-Antigravity IDE          1 hr 18 mins        ███████░░░░░░░░░░░░░░░░░░   27.37 % 
-Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+Antigravity Desktop      5 hrs 2 mins        ████████████████░░░░░░░░░   62.90 % 
+Antigravity IDE          2 hrs 52 mins       █████████░░░░░░░░░░░░░░░░   35.95 % 
+Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 
 💻 Operating System: 
-Linux                    4 hrs 45 mins       █████████████████████████   100.00 % 
+Linux                    8 hrs               █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -188,7 +188,7 @@ Go                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/izdrail/izdrail/master/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 15:00:03 UTC
+ Last Updated on 18/12/2026 23:36:44 UTC
 <!--END_SECTION:waka-->
 ---
 
