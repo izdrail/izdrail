@@ -111,7 +111,7 @@ class Profile extends Me
 # Weekly development breakdown
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C776%20hrs%2013%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C778%20hrs%2058%20mins-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue)
 
@@ -121,7 +121,7 @@ class Profile extends Me
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 17,827 Contributions in the Year 2026
+> 🏆 17,834 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -156,19 +156,20 @@ Sunday                   6831 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-PHP                      4 hrs 42 mins       ███████████████░░░░░░░░░░   58.68 % 
-Other                    1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
-Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
-JSON                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-Python                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
+PHP                      6 hrs 52 mins       █████████████████░░░░░░░░   67.01 % 
+Other                    1 hr 37 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.84 % 
+Markdown                 48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
+JSON                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
+Python                   8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
 
 🔥 Editors: 
-Antigravity Desktop      5 hrs 2 mins        ████████████████░░░░░░░░░   62.90 % 
-Antigravity IDE          2 hrs 52 mins       █████████░░░░░░░░░░░░░░░░   35.95 % 
-Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Antigravity Desktop      6 hrs 25 mins       ████████████████░░░░░░░░░   62.60 % 
+Antigravity IDE          3 hrs 40 mins       █████████░░░░░░░░░░░░░░░░   35.85 % 
+Antigravity CLI          5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+Antigravity              4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 
 💻 Operating System: 
-Linux                    8 hrs               █████████████████████████   100.00 % 
+Linux                    10 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -188,7 +189,7 @@ Go                       2 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/izdrail/izdrail/master/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 14:10:03 UTC
+ Last Updated on 19/12/2026 23:03:31 UTC
 <!--END_SECTION:waka-->
 ---
 
