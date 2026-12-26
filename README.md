@@ -111,17 +111,17 @@ class Profile extends Me
 # Weekly development breakdown
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C782%20hrs%2036%20mins-blue)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C786%20hrs%2045%20mins-blue)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-212.0%20million%20lines%20of%20code-blue)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-212.1%20million%20lines%20of%20code-blue)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 18,078 Contributions in the Year 2026
+> 🏆 18,105 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -132,21 +132,21 @@ class Profile extends Me
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                19396 commits       ████████░░░░░░░░░░░░░░░░░   30.09 % 
-🌆 Daytime                17528 commits       ███████░░░░░░░░░░░░░░░░░░   27.19 % 
-🌃 Evening                16260 commits       ██████░░░░░░░░░░░░░░░░░░░   25.22 % 
-🌙 Night                  11280 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+🌞 Morning                19596 commits       ████████░░░░░░░░░░░░░░░░░   30.25 % 
+🌆 Daytime                17584 commits       ███████░░░░░░░░░░░░░░░░░░   27.15 % 
+🌃 Evening                16303 commits       ██████░░░░░░░░░░░░░░░░░░░   25.17 % 
+🌙 Night                  11290 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   9810 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.22 % 
-Tuesday                  11407 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.70 % 
-Wednesday                11852 commits       █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
-Thursday                 8939 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
-Friday                   8418 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
-Saturday                 6531 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.13 % 
-Sunday                   7507 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
+Monday                   9836 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
+Tuesday                  11459 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
+Wednesday                11882 commits       █████░░░░░░░░░░░░░░░░░░░░   18.34 % 
+Thursday                 8959 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
+Friday                   8496 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
+Saturday                 6616 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+Sunday                   7525 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
 ```
 
 
@@ -156,21 +156,21 @@ Sunday                   7507 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Europe/London
 
 💬 Programming Languages: 
-PHP                      3 hrs 41 mins       ██████████████░░░░░░░░░░░   57.24 % 
-Other                    1 hr 32 mins        ██████░░░░░░░░░░░░░░░░░░░   24.00 % 
-Markdown                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
-Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-Makefile                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
+Other                    3 hrs 9 mins        █████████████░░░░░░░░░░░░   53.73 % 
+PHP                      1 hr 30 mins        ██████░░░░░░░░░░░░░░░░░░░   25.70 % 
+Markdown                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 % 
+Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+Makefile                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 
 🔥 Editors: 
-Antigravity Desktop      2 hrs 44 mins       ███████████░░░░░░░░░░░░░░   42.64 % 
-Antigravity IDE          2 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   41.00 % 
-Antigravity              17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-VS Code                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.04 % 
-Antigravity CLI          11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
+Antigravity IDE          1 hr 57 mins        ████████░░░░░░░░░░░░░░░░░   33.44 % 
+Antigravity Desktop      1 hr 57 mins        ████████░░░░░░░░░░░░░░░░░   33.20 % 
+Antigravity CLI          1 hr 9 mins         █████░░░░░░░░░░░░░░░░░░░░   19.82 % 
+VS Code                  15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Antigravity              13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
 
 💻 Operating System: 
-Linux                    6 hrs 26 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 52 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Python** 
@@ -190,7 +190,7 @@ C++                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/izdrail/izdrail/master/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 14:58:11 UTC
+ Last Updated on 26/12/2026 23:43:38 UTC
 <!--END_SECTION:waka-->
 ---
 
